@@ -1,0 +1,104 @@
+html{
+    scroll-behavior: smooth;
+}
+img{ 
+  max-width: 100%;
+  height: auto;
+}
+*{
+    margin: 0;
+   
+    box-sizing: border-box;
+}
+:root{
+    --main-color:#d94b83;
+    --bg-color:#f8eef1;
+    --text-color:#2d2d2d;
+}
+
+body{
+    font-family: Poppins;
+    background-color: #FFF5F8;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+nav .logo{
+   
+    color:#D6336C;
+}
+nav a{
+    text-decoration: none;
+    color: #333;
+    margin: 0 15px;
+}
+nav a:hover{
+    color: #D6336C;
+}
+.home{
+    display: flex;
+    background-color: #FFF5F8;
+    gap: 40px;
+}
+.text{
+    flex: 1;
+    
+}
+.text h1{
+     font-size: 75px;
+    line-height: 1.1;
+    font-family: 'Cormorant Garamond', serif;
+    margin-bottom: 50px;
+    color: #D6336C;
+}
+.text p{
+    font-size: 20px;
+    color: #333;
+    margin-bottom: 30px;
+}
+.home img{
+    flex: 1;
+    max-width: 100%;
+    height: auto;
+}
+.products{
+    padding: 20px;
+    background-color: #fff;
+    display: flex;
+    gap: 20px;
+}
+
+
+.card{
+   width: 300px;
+}
+.card img{
+        width: 300px;
+}
+.card h3{
+    color: #D6336C;
+}
+.card p{
+    color: #333;
+}
+.card button{
+    background-color: #D6336C;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.card button:hover{
+    background-color: #C1275B;
+}
+footer{
+    margin: 20px ;
+    text-align: center;
+    padding: 5px;
+    color: #333;
+}
